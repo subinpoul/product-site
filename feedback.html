@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Feedback — MyStore</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">MyStore</a>
+      <nav class="nav">
+        <a href="index.html">Dashboard</a>
+        <a href="products.html">Products</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Feedback</h1>
+
+    <section class="panel">
+      <p>We'd love to hear from you — submit feedback about products or your shopping experience.</p>
+
+      <form id="feedbackForm" class="feedback-form">
+        <label>
+          Name
+          <input name="name" type="text" required>
+        </label>
+
+        <label>
+          Email
+          <input name="email" type="email" required>
+        </label>
+
+        <label>
+          Rating
+          <select name="rating" required>
+            <option value="">Choose</option>
+            <option>5</option>
+            <option>4</option>
+            <option>3</option>
+            <option>2</option>
+            <option>1</option>
+          </select>
+        </label>
+
+        <label>
+          Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Submit</button>
+          <button type="reset" class="btn ghost">Reset</button>
+        </div>
+
+        <p id="formResult" class="form-result" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">&copy; 2026 MyStore — Frontend demo</div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
